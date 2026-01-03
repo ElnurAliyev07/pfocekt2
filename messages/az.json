@@ -1,0 +1,124 @@
+{
+  "common": {
+    "loading": "Yüklənir..."
+  },
+  "header": {
+    
+  },
+  "footer": {
+    "all_rights_reserved": "Bütün hüquqlar qorunur",
+    "privacy_policy": "Məxfilik Siyasəti",
+    "terms_of_service": "İstifadə Şərtləri"
+  },
+  "not_found": {
+    "title": "Səhifə tapılmadı",
+    "description": "Bu səhifəni tapmaq üçün axtarış edin və ya başqa bir səhifəyə keçin.",
+    "back_to_home": "Ana səhifəyə keç"
+  },
+  "error": {
+    "title": "Xəta baş verdi",
+    "description": "Təəssüf ki, gözlənilməz bir xəta baş verdi. Zəhmət olmasa biraz sonra yenidən cəhd edin.",
+    "try_again": "Yenidən yoxla",
+    "back_to_home": "Ana səhifəyə qayıt"
+  },
+  "PatientGuide": {
+    "title": "Xəstə Təlimatı",
+    "description": "Xəstələr üçün faydalı məlumatlar və təlimatlar",
+    "pageTitle": "Xəstə Təlimatı",
+    "pageDescription": "Xəstəxanamızda xidmətlərimizdən yararlanmaq üçün sizə lazım olan bütün məlumatlar.",
+    "sections": {
+      "appointment": "Qəbula yazılma",
+      "appointmentContent": "Onlayn qeydiyyat sistemimiz vasitəsilə rahat şəkildə qəbula yazıla bilərsiniz. Qeydiyyat üçün şəxsi sənədlərinizi hazır saxlayın.",
+      "beforeExamination": "Müayinəyə gəlmədən əvvəl",
+      "beforeExaminationContent": "Müayinə üçün gələrkən əvvəlki müayinə nəticələrinizi, istifadə etdiyiniz dərmanların siyahısını və digər əlaqəli sənədləri yanınızda gətirin.",
+      "emergency": "Təcili yardım",
+      "emergencyContent": "Təcili yardım lazım olduqda dərhal 112 nömrəsinə zəng edin. Təcili olmayan hallarda isə növbə günü qeydiyyat bölməmizdən yazıla bilərsiniz."
+    },
+    "faq": {
+      "title": "Əlavə suallarınız var?",
+      "description": "Xəstə nümayəndələrimiz sizə kömək etmək üçün buradadır. Əlaqə məlumatlarımız:",
+      "contactPage": "Əlaqə səhifəsi"
+    }
+  },
+  "FAQ": {
+    "pageTitle": "Tez-tez verilən suallar",
+    "pageDescription": "Tez-tez verilən suallar və cavabları",
+    "items": [
+      {
+        "question": "Qəbula necə yazıla bilər?",
+        "answer": "Qeydiyyat bölməsinə daxil olaraq rahat şəkildə qeydiyyatdan keçə bilərsiniz."
+      },
+      {
+        "question": "Həkimlərin iş qrafiki necədir?",
+        "answer": "Həkimlərimiz həftə içi 09:00 - 18:00 saatları arasında xidmətinizdədirlər."
+      }
+    ],
+    "additionalQuestions": {
+      "title": "Əlavə suallarınız var?",
+      "description": "Əgər sualınıza cavab tapa bilməmisinizsə, bizimlə əlaqə saxlamaqdan çəkinməyin.",
+      "contactUs": "Bizimlə əlaqə saxlayın"
+    }
+  },
+  "PrivacyPolicy": {
+    "title": "Məxfilik Siyasəti",
+    "description": "Məxfilik siyasətimiz haqqında məlumat",
+    "intro": "Biz sizin məxfiliyyətinizi qorumağımızı özümüzə borc bilirik. Bu məxfilik siyasəti sizin şəxsi məlumatlarınızı necə topladığımızı, istifadə etdiyimizi, qoruduğumuzu və açıqladığımızı izah edir.",
+    "dataCollection": {
+      "title": "Məlumatların Toplanması",
+      "description": "Biz sizdən aşağıdakı məlumatları toplaya bilərik:",
+      "items": [
+        "Ad, soyad, e-poçt ünvanı, telefon nömrəsi kimi şəxsi məlumatlar",
+        "Ziyarət etdiyiniz səhifələr və istifadə etdiyiniz xidmətlər haqqında məlumat",
+        "İP ünvanı, brauzer növü, giriş/çıxış məlumatları kimi texniki məlumatlar"
+      ]
+    },
+    "dataUsage": {
+      "title": "Məlumatlardan İstifadə",
+      "description": "Toplanan məlumatlar aşağıdakı məqsədlər üçün istifadə olunur:",
+      "items": [
+        "Xidmətlərimizi təqdim etmək və yaxşılaşdırmaq",
+        "İstifadəçilərlə əlaqə saxlamaq",
+        "Qanuni tələblərə uyğunluq"
+      ]
+    },
+    "dataProtection": {
+      "title": "Məlumatların Qorunması",
+      "description": "Məlumatlarınızı qorumaq üçün təhlükəsizlik tədbirləri həyata keçiririk. Lakin, internet üzərindən ötürülən heç bir məlumat tam təhlükəsiz deyil."
+    },
+    "changes": {
+      "title": "Dəyişikliklər",
+      "description": "Məxfilik siyasətimizdə dəyişikliklər edə bilərik. Dəyişikliklər barədə sizə məlumat verəcəyik."
+    }
+  },
+  "TermsOfService": {
+    "title": "İstifadə Şərtləri",
+    "description": "Xidmətlərimizdən istifadə şərtləri",
+    "intro": "Xoş gəlmisiniz! Xidmətlərimizdən istifadə etməzdən əvvəl bu istifadə şərtlərini diqqətlə oxuyun.",
+    "sections": [
+      {
+        "title": "1. Xidmətlərdən İstifadə",
+        "content": "Xidmətlərimizdən istifadə etməklə siz bu şərtlərlə razılaşdığınızı bəyan edirsiniz. Xidmətlərimizdən yalnız qanunlara uyğun məqsədlər üçün istifadə edə bilərsiniz."
+      },
+      {
+        "title": "2. Hesab Təhlükəsizliyi",
+        "content": "Hesab məlumatlarınızı məxfi saxlamalı və hər hansı bir icazəsiz girişə qarşı tədbirlər görməlisiniz. Hesabınızda baş verən bütün fəaliyyətlər üçün məsuliyyət daşıyırsınız."
+      },
+      {
+        "title": "3. Müştəri Məlumatları",
+        "content": "Sizdən tələb olunan bütün məlumatlar dəqiq, güncəllənmiş və tam olmalıdır. Yalnış və ya köhnə məlumatlar xidmətlərimizdən düzgün istifadəyə mane ola bilər."
+      },
+      {
+        "title": "4. Məxfilik",
+        "content": "Məxfilik siyasətimiz şəxsi məlumatlarınızı necə topladığımızı, istifadə etdiyimizi və qoruduğumuzu izah edir. Məxfilik siyasətimizi diqqətlə oxuyun."
+      },
+      {
+        "title": "5. Dəyişikliklər",
+        "content": "İstifadə şərtlərində dəyişikliklər etmək hüququmuz qorunur. Dəyişikliklər barədə sizə məlumat verəcəyik."
+      },
+      {
+        "title": "6. Əlaqə",
+        "content": "İstifadə şərtləri ilə bağlı hər hansı sualınız varsa, bizimlə əlaqə saxlaya bilərsiniz."
+      }
+    ]
+  }
+}
